@@ -89,7 +89,7 @@ social_links:
 hide_site_feed_link: true
 
 main_navigation:
-  - title: Conference
+  - title: Congress
     children:
       - title: Committees
         url: /committees
@@ -114,8 +114,8 @@ main_navigation:
     children:
       - title: APBJC Registration
         url: /how_to_register
-      - title: Conference Fellowships
-        url: /conference_fellowships
+      - title: Congress Fellowships
+        url: /congress_fellowships
   - title: Programme
     children:
       - title: Scientific Programme
@@ -124,7 +124,7 @@ main_navigation:
         url: /keynotes
   - title: Venue
     children:
-      - title: Conference Venue
+      - title: Congress Venue
         url: /venue
       - title: Hotels
         url: /hotels
@@ -169,7 +169,7 @@ deadlines:
   fellow_application: "July 29, 2027, 23:59 AoE"
 
 dates:
-  conference: "September 28 - October 1, 2027"
+  congress: "September 28 - October 1, 2027"
   ascs: "September 28, 2027"
   cfp: "February 22, 2027"
   cfa: "TBA"
