@@ -4,7 +4,7 @@ title: Committees
 page_class: committees-page
 ---
 
-## Conference Chairs
+## Congress Chairs
 
 | [Niranjan Nagarajan](mailto:niranjan@nus.edu.sg) | National University of Singapore |
 | [Shoba Ranganathan](mailto:shoba.ranganathan1@gmail.com) | Macquarie University |
