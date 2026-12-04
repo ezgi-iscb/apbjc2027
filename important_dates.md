@@ -56,7 +56,7 @@ title: Important Dates
 
 ---
 
-## Conference Fellowships
+## Congress Fellowships
 
 - **Application deadline**: {{ site.deadlines.fellow_application }}
 - **Notification**: {{ site.dates.fellow_notification }}
@@ -69,13 +69,13 @@ title: Important Dates
 - **Tutorial registration deadline**: {{ site.deadlines.tutorial_registration }} (If not sold out.)
 
 - **Last day of booking the student hotel at the discounted rate**: {{ site.deadlines.discounted_student_hotel }}
-- **Last day of booking the conference hotel at the discounted rate**: {{ site.deadlines.discounted_hotel }}
+- **Last day of booking the congress hotel at the discounted rate**: {{ site.deadlines.discounted_hotel }}
 
 ---
 
-## Conference
+## Congress
 
-- **APBJC**: {{ site.dates.conference }}
+- **APBJC**: {{ site.dates.congress }}
 - **Asian Student Council Symposium**: {{ site.dates.ascs }}
 
 ---
