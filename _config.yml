@@ -76,10 +76,10 @@ social_links:
       url: "https://x.com/"
     - title: APBJC at BlueSky 
       icon: bluesky
-      url: "https://bsky.app/profile/apbjc.bsky.social"
+      url: "https://bsky.app/"
     - title: APBJC at LinkedIn
       icon: linkedin
-      url : "https://www.linkedin.com/company/iscb"
+      url : "https://www.linkedin.com/"
 #
 #   Hide syndication feed subscription link.
 #     RSS / Atom feed link is always rendered as the last item of social-links
