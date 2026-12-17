@@ -5,9 +5,9 @@
 <svg
    version="1.1"
    id="svg1"
-   width="208"
+   width="200"
    height="80"
-   viewBox="0 0 610.72736 203.76779"
+   viewBox="0 -20 610.1 244.05021"
    xmlns:xlink="http://www.w3.org/1999/xlink"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
@@ -469,7 +469,7 @@
   </defs>
   <g
      id="layer-MC0"
-     transform="translate(-29.870571,-26.5432)">
+     transform="translate(10.129429,-26.5432)">
     <path
        id="path1"
        d="m 0,0 h 2.984 v 2.984 c 0,18.173 8.597,34.374 21.935,44.755 h -10 c -32.958,0 -59.675,-26.717 -59.675,-59.674 V -21.936 C -34.374,-8.597 -18.173,0 0,0"
